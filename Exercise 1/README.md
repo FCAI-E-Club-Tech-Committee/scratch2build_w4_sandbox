@@ -21,7 +21,7 @@
 2. **Create and switch to your isolated feature branch:**
 
     ```bash
-    git checkout -b feature/<yourname>-card
+   ` git checkout -b feature/<yourname>-card`
     ```
     *(Example: `git checkout -b feature/sara-ahmed-card`)*
 
@@ -38,7 +38,7 @@ Open `index.html` in VS Code and paste your `<article class="member-card">` insi
 
 4. **Stage, commit, and push your branch to GitHub:**
 
-    ```bash
+    ```bashgit commit
     git add index.html
     git commit -m "feat: add participant profile card for [Your Name]"
     git push -u origin feature/<yourname>-card
